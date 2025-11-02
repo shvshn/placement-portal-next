@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: #eff6ff;
+  --color-primary-100: #dbeafe;
+  --color-primary-200: #bfdbfe;
+  --color-primary-300: #93c5fd;
+  --color-primary-400: #60a5fa;
+  --color-primary-500: #3b82f6;
+  --color-primary-600: #2563eb;
+  --color-primary-700: #1d4ed8;
+  --color-primary-800: #1e40af;
+  --color-primary-900: #1e3a8a;
+  
+  --shadow-card: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05);
+  
+  --radius-xl: 1rem;
+}
+
+@layer base {
+  html, body {
+    height: 100%;
+  }
+  body {
+    @apply bg-white text-slate-800 antialiased;
+  }
+  a {
+    @apply text-primary-600 hover:text-primary-700;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-xl shadow-card border border-slate-100;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-lg bg-primary-600 px-4 py-2 text-white hover:bg-primary-700 transition-colors;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center rounded-lg border border-primary-600 text-primary-600 px-4 py-2 hover:bg-primary-50 transition-colors;
+  }
+  .input {
+    @apply w-full rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500;
+  }
+}
+
